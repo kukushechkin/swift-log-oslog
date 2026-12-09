@@ -8,8 +8,7 @@ For non-trivial changes that affect the public API, the Swift Log OSLog project 
 [Swift Evolution](https://github.com/apple/swift-evolution/blob/main/process.md) process.
 
 The process covers the whole `swift-log-oslog` package. This includes the `OSLogHandler` target and the
-`SensitivityAttribute` target. The `SensitivityAttribute` target contains `Sensitivity`, `RedactionLogHandler`, and the
-`package` code that `OSLogHandler` uses to split and cache metadata.
+`SensitivityAttribute` target. The `SensitivityAttribute` target contains `Sensitivity` and `RedactionLogHandler`.
 
 Writing a proposal first helps discuss multiple possible solutions early, apply useful feedback from other
 contributors, and avoid reimplementing the same feature multiple times.
